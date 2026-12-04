@@ -46,17 +46,17 @@ The stack is React 19, Vite, TypeScript, Tailwind CSS, Express, tRPC, Drizzle OR
 
 ### 1. Get the source and install dependencies
 
-Download the project source or clone a repository that actually contains this Northstar code, then enter its root directory:
+Download the project source, or clone a repository that actually contains this Northstar code, then enter its root directory. The requested GitHub destination is `sanjanapriyachintham/sanjana-priya`; its upload is currently blocked by the integration's repository write permissions, so do not assume the remote already contains Northstar.
 
 ```bash
-git clone https://github.com/sanjanapriyachintham/sanjana-priya.git northstar
+git clone <repository-containing-northstar> northstar
 cd northstar
 corepack enable
 corepack prepare pnpm@10.18.0 --activate
 pnpm install --frozen-lockfile
 ```
 
-This is the requested GitHub export destination. It is separate from the Manus-managed source repository; changes do not automatically synchronize between the two repositories.
+Replace the repository placeholder with an authorized repository that contains the application. For downloaded source, skip the clone step and enter the extracted project folder. The GitHub export is separate from the Manus-managed source repository; changes do not automatically synchronize between the two repositories.
 
 The commands in this README assume a POSIX shell such as Bash, macOS Terminal, or WSL on Windows; the package scripts use POSIX-style environment assignments.
 

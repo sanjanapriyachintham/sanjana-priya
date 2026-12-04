@@ -9,7 +9,10 @@
 - [x] Save the delivered application as a canonical checkpoint and complete the requested deployment. Application version 39d8112a5b5bde7dfa2f7bb8b18b78cda5e4444f was published successfully.
 - [x] Add instructions to the README on how students and developers can set up Northstar, including hosted onboarding, sample limitations, dependencies, environment configuration, migrations, development, testing, production serving, and troubleshooting. Instructions were checked against the package scripts, authentication and runtime configuration, migration CLI, schema, and Dockerfile; no live credentials are included.
 
+- [x] Prepare credential-free GitHub CI for pushes to main and pull requests, including locked dependency installation, typecheck, mocked unit tests, production output checks and a Docker build. Save the Railway native GitHub/Wait for CI runbook and protect environment-file variants from commits. Local typecheck, 13 tests and production build pass; the remote Docker CI job has not run.
 - [ ] Set up a live deployment pipeline on Vercel or Railway for Northstar: preserve the existing Manus deployment, export the application to the requested GitHub repository without rewriting its history, run typecheck/tests/build on pushes and pull requests, and connect successful production-branch changes to an account-owned hosting service with secrets kept server-side. Report an external URL only after verified deployment; distinguish repository preparation from live hosting and identify any remaining database, OAuth or AI integration blockers.
+
+GitHub export is prepared locally in `/home/ubuntu/northstar-github`, preserving the original repository commit and README. Git push and the native content API both returned HTTP 403; the remote remains unchanged. The authorized GitHub integration needs repository contents and workflow write access for this repository. Railway is enabled but no usable API token reached the execution environment; authenticated reads returned Not Authorized. No Railway service/database was created, no production database was copied, and no external deployment is claimed.
 
 ## Verification evidence
 

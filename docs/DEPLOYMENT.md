@@ -6,6 +6,8 @@ This is the runbook for an independent Railway deployment of the Northstar appli
 
 The external deployment is **not verified live yet**. Treat setup as pending until an authorized owner has access to the GitHub/Railway account, confirms the runtime settings, installs the source, and verifies the Manus OAuth and AI configuration. No Railway URL is claimed in this document.
 
+On 2026-12-04, local typecheck, all 13 unit tests, and the production build passed. The GitHub export commit was prepared locally, but GitHub rejected both Git push and the native content API with HTTP 403 (`Resource not accessible by integration`); the remote repository was not changed. Repository contents write permission and workflow write permission must be granted to the authorized integration for this repository before the source/CI can be uploaded. Railway was enabled without a usable API credential in the execution environment, and its authenticated reads returned `Not Authorized`. Supply a workspace-scoped token through the secure Railway API settings, not chat. No Railway service or database was created, and no GitHub Actions run has been verified.
+
 The supplied container is the production contract:
 
 - Node.js 22 (`node:22-bookworm-slim`)
