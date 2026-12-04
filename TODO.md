@@ -1,0 +1,16 @@
+# Northstar delivery
+
+- [x] Personal onboarding captures education, interests, existing skills, career goal, available weekly time, target date, and current challenges. A persistent student profile personalizes guidance and can be updated as circumstances change.
+- [x] A real AI-generated career roadmap offers clear milestones, skill priorities, and practical outcomes aligned to the student’s goal. A daily dashboard explains current focus and the most useful next action, rather than job listings or generic chat.
+- [x] A manageable weekly action plan includes details, time estimates, steps, and completion tracking. Guided check-ins capture progress, confidence and blockers and adapt the next steps without losing completed work. Previous completed milestones remain in earlier chapters when the plan evolves.
+- [x] A progress journal stores reflections and evidence. Milestone and skill progress shows how completed actions contribute to the goal, with honest labels rather than unsupported job-readiness scores.
+- [x] Secure student accounts preserve each student’s private journey across sessions. Anonymous visitors can explore a clearly labelled local sample, not a simulated account. Private query caches are account-scoped; authenticated first-time students see explicit onboarding, and logout clears private cached data.
+- [x] The responsive web experience is connected end to end, typechecked, tested, reviewed, and prepared for deployment. All five intended page routes appear in the route manifest. Health, page routes, assets and the unauthenticated API rejection were verified through HTTP. Profile changes leave a persistent refresh prompt if AI regeneration fails.
+- [x] Save the delivered application as a canonical checkpoint and complete the requested deployment. Application version 39d8112a5b5bde7dfa2f7bb8b18b78cda5e4444f was published successfully.
+- [x] Add instructions to the README on how students and developers can set up Northstar, including hosted onboarding, sample limitations, dependencies, environment configuration, migrations, development, testing, production serving, and troubleshooting. Instructions were checked against the package scripts, authentication and runtime configuration, migration CLI, schema, and Dockerfile; no live credentials are included.
+
+- [ ] Set up a live deployment pipeline on Vercel or Railway for Northstar: preserve the existing Manus deployment, export the application to the requested GitHub repository without rewriting its history, run typecheck/tests/build on pushes and pull requests, and connect successful production-branch changes to an account-owned hosting service with secrets kept server-side. Report an external URL only after verified deployment; distinguish repository preparation from live hosting and identify any remaining database, OAuth or AI integration blockers.
+
+## Verification evidence
+
+The additive careerJourneys migration is applied. One small live structured AI call succeeded using the available project model. Application tests use mocked AI for repeat validation; 13 tests pass. The production frontend and server build succeeds. Read-only implementation review findings on account privacy and retry state were corrected. Browser-based testing was not performed.
